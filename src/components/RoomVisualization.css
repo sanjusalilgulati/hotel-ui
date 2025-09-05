@@ -1,0 +1,35 @@
+.visualization-container {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+/* Left hallway */
+.hallway {
+  width: 120px;
+  height: auto;
+  border: 2px solid #555;
+  margin-right: 30px;
+}
+
+/* Floors stacked vertically */
+.floors {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* space between floors */
+}
+
+/* Each floor row */
+.floor-row {
+  display: flex;
+  gap: 8px; /* space between rooms */
+}
+
+/* Each room box */
+.room {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #333;
+  background: #fff;
+  box-sizing: border-box;
+}
